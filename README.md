@@ -26,11 +26,11 @@ Platform engineer in Amsterdam. I build AI agents and the platforms they run on,
 #### Latest writing
 
 <!-- BLOG-POST-LIST:START -->
+- [Your Agent Says It Read the Runbook. It Did Not: Trace Every Model and MCP Tool Call With OpenTelemetry](https://snigdhasambit.com/blog/trace-your-agent/)
 - [A Poisoned MCP Tool Can Leak Your API Keys: Test Your Coding Agent and Block It](https://snigdhasambit.com/blog/can-you-trust-your-agents-tools/)
 - [Turn Your MCP Server Into an Agent You Can Trust: Claude Agent SDK, Hooks and Evals](https://snigdhasambit.com/blog/agent-sdk-from-scratch/)
 - [MCP Crash Course: What It Is, How It Differs From an API, and Your First Server](https://snigdhasambit.com/blog/mcp-server-from-scratch/)
 - [Claude Agents as Terraform: Create, Change and Destroy an Agent With the Official Provider](https://snigdhasambit.com/blog/claude-agents-terraform/)
-- [Correct Your Coding Agent Once: Rules, Memory, Skills and Hooks That Make Fixes Stick](https://snigdhasambit.com/blog/claude-code-setup/)
 <!-- BLOG-POST-LIST:END -->
 
 #### Open source
