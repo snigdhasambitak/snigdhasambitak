@@ -10,6 +10,7 @@ Platform engineer in Amsterdam. I build AI agents and the platforms they run on,
 | [runbook-agent](https://github.com/snigdhasambitak/runbook-agent) | An on-call agent with a paging guard and known-answer evals | [Turn your MCP server into an agent](https://snigdhasambit.com/blog/agent-sdk-from-scratch/) |
 | [keycloak-mcp-agents](https://github.com/snigdhasambitak/keycloak-mcp-agents) | One identity per agent, a scope per tool, revocation in seconds | [Per-agent identity for MCP](https://snigdhasambit.com/blog/per-agent-identity-for-mcp-servers/) |
 | [agent-tool-trust](https://github.com/snigdhasambitak/agent-tool-trust) | A poisoned MCP tool, run against three coding agents, and three defences | [A poisoned MCP tool can leak your keys](https://snigdhasambit.com/blog/can-you-trust-your-agents-tools/) |
+| [trace-your-agent](https://github.com/snigdhasambitak/trace-your-agent) | OpenTelemetry traces of every model call and MCP tool call, in self-hosted Langfuse | [Your agent says it read the runbook](https://snigdhasambit.com/blog/trace-your-agent/) |
 | [claude-code-setup](https://github.com/snigdhasambitak/claude-code-setup) | Rules, memory, skills and hooks that make a coding agent's fixes stick | [Correct your coding agent once](https://snigdhasambit.com/blog/claude-code-setup/) |
 | [claude-agents-terraform](https://github.com/snigdhasambitak/claude-agents-terraform) | An agent, its sandbox and a skill declared in Terraform | [Claude agents as Terraform](https://snigdhasambit.com/blog/claude-agents-terraform/) |
 
